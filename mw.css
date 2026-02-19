@@ -1,0 +1,87 @@
+﻿/* Karen Bojorquez Gil */
+html {
+	background-color: darkseagreen;
+}
+body{
+	background-color: gainsboro;
+	width: 75%;
+	font-family: Candara, sans-serif;
+	margin: 0 auto;
+}
+
+header img {
+	width: 100%;
+}
+
+main { /* added */
+	display: flex;
+	align-items: first baseline;
+}
+
+nav {
+	margin-top: 15px;
+	flex-basis: 15%;
+}
+nav a {
+	text-decoration: none; 
+	font-weight:bold;
+	font-size: 110%;
+	color: navy;
+}
+
+nav a:hover, nav a:focus { /**added**/
+	color: sienna;
+}
+
+nav ul {
+	list-style:none;
+}
+
+blockquote {
+	 background-color:  navy;
+	 color: white;
+	 padding: 0 10px;
+	 width: 40%;
+	 font-size: 125%;
+	 margin: 10px 20px;
+	 float: right;
+ }
+
+section {
+	margin-top: 10px;
+	font-size: 120%;
+	flex-basis: 50%;
+}
+
+section p:last-child {
+	clear: right;
+}
+
+aside {	
+	margin-right: 10px;
+	margin-left: 50px;
+	flex-basis: 35%;
+}
+aside h2{ 
+	font-size: 1.2em;
+	margin-bottom:0;
+}
+aside p {
+	margin-top: 5px;
+}
+
+
+footer {
+	padding: 5px 0;
+	text-align: center;
+	background-color: gainsboro;
+	border-top: 2px solid dimgray;
+}
+footer img {
+	height: 10%; 
+	width: 10%;
+}
+
+
+
+
